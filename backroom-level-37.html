@@ -20,6 +20,50 @@ body.dark-mode{--paper:#191a1c;--ink:#eee9df;--muted:#aaa69d;--sage:#a3ad91;--da
 @media(max-width:740px){.hero{grid-template-columns:1fr;gap:25px;padding:42px 0 30px}.hero-art{height:280px;grid-row:1}.content{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.features{padding-bottom:55px}.panel,.side{padding:24px}}
 @media(max-width:460px){.wrap{width:calc(100% - 30px)}header{height:67px}.brand{font-size:9px}.head-right{gap:9px}.back{font-size:10px}.hero h1{font-size:52px}.hero-art{height:235px}.theme-control{transform:scale(.88);transform-origin:right center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Mobile-first layout refinements */
+@media(max-width:740px){
+  .wrap{width:min(100% - 32px,560px)}
+  header{height:auto;min-height:68px;padding:10px 0;gap:8px;align-items:center}
+  .brand{font-size:10px;letter-spacing:.11em;white-space:nowrap}
+  .head-right{gap:8px;min-width:0}
+  .back{font-size:11px;white-space:nowrap}
+  .theme-control{min-width:76px;transform:scale(.82);transform-origin:right center;margin-left:-5px}
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:34px 0 25px}
+  .hero-copy{order:0}
+  .hero-art{order:1;height:clamp(190px,54vw,285px);border-radius:12px}
+  .hero h1{font-size:clamp(48px,13vw,66px);line-height:.98;margin:12px 0}
+  .eyebrow{font-size:9px;letter-spacing:.15em}
+  .lead{font-size:14px;line-height:1.65;margin:0}
+  .buttons{gap:9px;margin-top:18px}
+  .btn{min-height:44px;padding:11px 13px;font-size:10px}
+  .dev-banner{align-items:flex-start;gap:9px;padding:13px;font-size:11px;line-height:1.55}
+  .dev-dot{flex:none;margin-top:4px}
+  .dev-banner strong{white-space:nowrap}
+  .content{display:flex;flex-direction:column;gap:12px;padding:18px 0 48px}
+  .panel,.side{padding:21px}
+  .panel h2,.side h2,.features h2{font-size:27px}
+  .panel p,.side p,.feature p{font-size:12px;line-height:1.7}
+  .number{font-size:42px}
+  .features{padding-bottom:45px}
+  .features h2{margin:7px 0 16px}
+  .grid{grid-template-columns:1fr;gap:10px}
+  .feature{padding:18px}
+  .preview{margin-bottom:45px;padding:21px}
+  .preview h2{font-size:24px;line-height:1.2}
+  footer{gap:12px;flex-wrap:wrap;font-size:10px}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 26px)}
+  .brand{font-size:9px}
+  .back{font-size:10px}
+  .theme-control{transform:scale(.74);margin-left:-10px}
+  .hero h1{font-size:47px}
+  .buttons{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .dev-banner{font-size:10px}
+}
+
 </style></head>
 <body><div class="wrap">
 <header><a class="brand" href="index.html">MY PRODUCT <b>STUDIO</b></a><div class="head-right"><a class="back" href="index.html#projects">← All projects</a><div class="theme-control" aria-label="Lamp and light switch"><div class="lamp-scene" aria-hidden="true"><span class="lamp-glow"></span><svg class="lamp-icon" viewBox="0 0 60 55"><path d="M29 0v12" stroke="#8d897f" stroke-width="2"/><path class="lamp-shade" d="M12 13h36l-7 15H19Z"/><path class="lamp-bulb" d="M24 28h12l-2 8h-8Z"/><path class="lamp-rays" d="M11 33l-5 3M49 33l5 3M30 39v7M16 22l-5-2M44 22l5-2"/></svg></div><button class="pull-switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Turn on dark mode" title="Pull the chain to toggle the lamp"></button></div></div></header>
